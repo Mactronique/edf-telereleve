@@ -2,8 +2,6 @@
 
 Programme PHP pour lire les informations client du compteur électrique.
 
-[![Build Status](https://travis-ci.org/Mactronique/edf-telereleve.svg?branch=master)](https://travis-ci.org/Mactronique/edf-telereleve)
-
 [English version](README-en.md)
 
 # Changement dans la version 1.0
@@ -13,7 +11,7 @@ Programme PHP pour lire les informations client du compteur électrique.
 
 # Pré-requis
 
-* PHP 7.4 ou plus récent.
+* PHP 8.2 ou plus récent.
 * L'extension SQLite pour PHP.
 * [composer 2](https://getcomposer.org)
 * Le port série du compteur électrique connecté à votre ordinateur.

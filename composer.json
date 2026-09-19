@@ -31,7 +31,7 @@
     "telereleve"
   ],
   "require": {
-    "php": ">=7.4",
+    "php": ">=8.2",
     "symfony/console": "^5.4",
     "symfony/config": "^5.4",
     "symfony/yaml": "^5.4",
@@ -47,7 +47,7 @@
     "influxdb/influxdb-php": "For use InfluxDB Storage"
   },
   "require-dev": {
-    "atoum/atoum": "^3.0",
+    "phpunit/phpunit": "^10.5",
     "friendsofphp/php-cs-fixer": "^3.64"
   }
 }
