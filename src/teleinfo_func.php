@@ -89,7 +89,7 @@ function handlePuissance()
 //
 //  enregistre la consommation en Wh
 //
-function handleConso()
+function handleConso(): void
 {
     global $sqlite;
     $db = new SQLite3($sqlite);

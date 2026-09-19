@@ -22,7 +22,7 @@ class StorageSqlite implements StorageInterface
     /**
      * Save the releve.
      */
-    public function save(ReleveInterface $releve)
+    public function save(ReleveInterface $releve): void
     {
         $db = new \SQLite3($this->path);
 

@@ -51,7 +51,7 @@ class StorageChain implements StorageInterface
      *
      * @throws StorageException
      */
-    public function save(ReleveInterface $releve)
+    public function save(ReleveInterface $releve): void
     {
         foreach ($this->storages as $key => $storage) {
             try {
@@ -121,7 +121,7 @@ class StorageChain implements StorageInterface
      *
      * @throws StorageException
      */
-    private function loadStorage()
+    private function loadStorage(): void
     {
         foreach ($this->configs['storages'] as $key => $config) {
             if (!isset($config['driver'])) {

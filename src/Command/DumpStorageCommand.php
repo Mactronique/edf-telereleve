@@ -19,7 +19,7 @@ use Symfony\Component\Yaml\Yaml;
 
 class DumpStorageCommand extends Command
 {
-    protected function configure()
+    protected function configure(): void
     {
         $this
             ->setName('dump:storage')

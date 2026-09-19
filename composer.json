@@ -32,13 +32,12 @@
   ],
   "require": {
     "php": ">=8.2",
-    "symfony/console": "^5.4",
-    "symfony/config": "^5.4",
-    "symfony/yaml": "^5.4",
+    "symfony/console": "^7.4",
+    "symfony/config": "^7.4",
+    "symfony/yaml": "^7.4",
     "psr/log": "^1.0",
-    "symfony/var-dumper": "^5.4",
-    "swiftmailer/swiftmailer": "^6.1",
-    "symfony/mailer": "^5.4",
+    "symfony/var-dumper": "^7.4",
+    "symfony/mailer": "^7.4",
     "twig/twig": "^2.4 || ^3.0",
     "monolog/monolog": "^2.0 || ^3.0",
     "ext-sqlite3": "*"

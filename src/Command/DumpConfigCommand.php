@@ -15,7 +15,7 @@ use Symfony\Component\Yaml\Yaml;
 
 class DumpConfigCommand extends Command
 {
-    protected function configure()
+    protected function configure(): void
     {
         $this
             ->setName('dump:config')
